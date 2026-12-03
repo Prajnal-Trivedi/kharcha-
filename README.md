@@ -1,2 +1,2 @@
 # kharcha-
-A budget tracker app fro studenst and individuals who are too lazy to manage their expenses 
+A budget tracker app for students and individuals who are too lazy to manage their expenses. The application includes use cases which involves feeding your expenses in the app like a notepad, except the app can help you track where you spend daily and how can you realistically achieve you dream goal. it has a separate section for wants and needs. perfectly suitable for people who want to be responsible towards their expenses.   
